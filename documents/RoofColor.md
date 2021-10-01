@@ -2,5 +2,12 @@
 
 ## Safe knowledge
 
-* General roof color is hardcoded in the game
-* Roof color is modulated by the base color
+* The roof base color is hardcoded in the game
+
+### Roof color is modulated by the base color
+
+Not how the complementary color is mixed into the base color:
+[[/images/ERoofColors.png]]
+
+[[/images/GreyRamp.png]]
+
