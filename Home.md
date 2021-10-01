@@ -1,2 +1,4 @@
+[[LTexture Overview|TextureOverview]]
 
-[Texture Overview](/documents/TextureOverview)
+Test 2:
+[Texture Overview](../documents/TextureOverview)
