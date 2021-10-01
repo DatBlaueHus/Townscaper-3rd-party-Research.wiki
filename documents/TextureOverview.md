@@ -9,4 +9,5 @@ Three small png files are controlling the vast majority of Townscaper's texturin
 # TownPalette function and mapping
 
 This chapter requires some basic understanding of UV mapping. Shortly said, UV mapping is about mapping a plane onto a model. Usually, the coordinates here are in the range of 0..1, exceeding values are wrapped.
-![](../images/ExamplePalette)
+
+[[/images/ExamplePalette.png]]
