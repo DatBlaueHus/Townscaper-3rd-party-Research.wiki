@@ -7,7 +7,7 @@
 ### Roof color is modulated by the base color
 
 Not how the complementary color is mixed into the base color:
-[[/images/ERoofColors.png]]
+[[/images/RoofColors.png]]
 
 [[/images/GreyRamp.png]]
 
