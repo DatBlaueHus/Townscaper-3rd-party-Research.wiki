@@ -30,4 +30,4 @@ That is of course a far cry from the display in the game, but that is to be expe
 
 Well, the texture is the original game texture, which is a measily 128 x 128 px.
 
-There is no way to simply export Townscaper's shader magic, so you have to do some [[Model Postprocessing|ModelPostprocessing]
+There is no way to simply export Townscaper's shader magic, so you have to do some [[Model Postprocessing|ModelPostprocessing]]
