@@ -4,11 +4,9 @@ To get started with Townscaper modifications, I suggest to start with understand
 
 If you like to export these data, use and postprocess Townscaper's OBJ export:
 
-[[Texture Overview|TextureOverview]
+[[Model Import|ModelImport]]
 
-[[Model Import|ModelImport]
-
-[[Model Postprocessing|ModelPostprocessing]
+[[Model Postprocessing|ModelPostprocessing]]
 
 [[Shader Guide|ShaderGuide]]
 
